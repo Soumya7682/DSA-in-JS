@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Soumya7682/DSA-in-JS/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Soumya7682/DSA-in-JS/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Soumya7682/DSA-in-JS/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Soumya7682/DSA-in-JS/tree/master/0031-next-permutation) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Soumya7682/DSA-in-JS/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Soumya7682/DSA-in-JS/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/Soumya7682/DSA-in-JS/tree/master/0041-first-missing-positive) |
 | [0205-isomorphic-strings](https://github.com/Soumya7682/DSA-in-JS/tree/master/0205-isomorphic-strings) |
